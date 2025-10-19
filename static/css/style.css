@@ -1,0 +1,201 @@
+/* BASE */
+body { margin:0; font-family:"Montserrat",sans-serif; background:#f9f9f9; color:#222; }
+.container { max-width:1100px; margin:0 auto; padding:0 15px; }
+a{text-decoration:none;color:inherit;}
+
+/* HEADER */
+.header { background:#fff; box-shadow:0 2px 6px rgba(0,0,0,.1); padding:15px 0; position:sticky; top:0; z-index:100; }
+.header-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+.logo{font-size:24px;font-weight:700;color:#2b70ff;}
+.nav a{margin:0 10px;font-weight:500;color:#333;transition:color .3s;}
+.nav a:hover{color:#2b70ff;}
+.contacts p{margin:0;font-size:14px;}
+
+/* BUTTONS */
+.btn{background:#2b70ff;color:#fff;border:none;border-radius:8px;padding:10px 20px;cursor:pointer;transition:background .3s;}
+.btn:hover{background:#1e55cc;}
+
+/* HERO */
+.hero{text-align:center;padding:80px 20px;background:linear-gradient(135deg,#e8f0ff,#ffffff);}
+.hero-inner h1{font-size:36px;margin-bottom:10px;color:#2b70ff;}
+.hero-inner .subtitle{font-size:18px;color:#555;margin-bottom:20px;}
+.hero-btn{display:inline-block;}
+
+/* CATEGORIES */
+.categories{padding:50px 20px;text-align:center;background:#eef4ff;}
+.categories h2{margin-bottom:25px;color:#2b70ff;}
+.category-list{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;}
+.category-card{background:#fff;padding:12px 20px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.1);transition:transform .3s;}
+.category-card:hover{transform:translateY(-5px);}
+
+/* PRODUCTS */
+.products{padding:50px 20px;}
+.products h2{text-align:center;margin-bottom:20px;}
+
+/* Product Description */
+.product-description {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    text-align: center;
+    background: #eef4ff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Product Cards */
+a.product-card {
+    display: block;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+    text-align:center;
+    padding:15px;
+    transition:transform .3s;
+}
+a.product-card:hover { transform:translateY(-5px);}
+a.product-card img { width:100%; height:auto; border-radius:8px; }
+a.product-card .product-name { margin-top:10px; font-weight:600; display:block; text-align:center; word-wrap:break-word; white-space:normal; line-height:1.4; }
+
+/* Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+
+/* PRODUCTS SLIDER */
+.products-slider-wrapper {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    overflow: hidden;
+    background: #eef4ff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.products-slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 20px;
+}
+
+.products-slider a.product-card {
+    flex: 0 0 23%;
+    box-sizing: border-box;
+}
+
+.products-slider a.product-card img {
+    width: 100%;
+    height: 200px; /* одинаковая высота */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #2b70ff;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.slider-btn:hover { background: #1e55cc; }
+
+.slider-btn.next { right: 10px; }
+.slider-btn.prev { left: 10px; }
+
+@media (max-width: 1024px) {
+    .products-slider a.product-card { flex: 0 0 48%; }
+}
+
+@media (max-width: 600px) {
+    .products-slider a.product-card { flex: 0 0 100%; }
+}
+
+/* PROMO */
+.promo{padding:50px 20px;text-align:center;background:#d6e4ff;}
+.promo h2{margin-bottom:10px;color:#2b70ff;}
+.promo p{font-size:16px;margin-bottom:5px;}
+
+/* CONTACT FORM */
+.contact-form{padding:50px 20px;background:#eef4ff;text-align:center;}
+.contact-form h2{margin-bottom:15px;color:#2b70ff;}
+.contact-form .form-subtitle{margin-bottom:20px;font-size:16px;color:#555;}
+.contact-form form{display:flex;flex-direction:column;align-items:center;gap:15px;}
+.contact-form .form-row{display:flex;flex-direction:column;width:100%;max-width:400px;gap:10px;}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:6px;border:1px solid #ccc;font-size:14px;}
+.contact-form button{width:150px;padding:12px 25px;border:none;border-radius:6px;background:#2b70ff;color:#fff;font-size:16px;cursor:pointer;transition:background .3s;}
+.contact-form button:hover{background:#1e55cc;}
+.success{color:green;font-weight:bold;margin-top:10px;}
+.error{color:red;font-weight:bold;margin-top:10px;}
+
+/* FOOTER */
+.footer{background:#2b70ff;color:#fff;text-align:center;padding:25px 15px;}
+.footer a{color:#fff;transition:color .3s;}
+.footer a:hover{color:#d6e4ff;}
+.footer-contacts p{margin:5px 0;}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+    .header-inner{flex-direction:column;gap:10px;}
+    .nav{margin-bottom:10px;}
+    .category-list{flex-direction:column;align-items:center;}
+    .form-row{width:100%;}
+}
+
+/* Floating WhatsApp & Telegram buttons */
+.social-buttons {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 9999;
+}
+.social-buttons a {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+.social-buttons a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+.social-buttons a::after{
+    content: attr(title);
+    position: absolute;
+    right: 60px;
+    background:#2b70ff;
+    color:#fff;
+    padding:5px 10px;
+    border-radius:5px;
+    font-size:12px;
+    opacity:0;
+    white-space:nowrap;
+    pointer-events:none;
+    transition:opacity 0.3s;
+}
+.social-buttons a:hover::after{ opacity:1; }
+
+/* Scroll Fade-In */
+.scroll-fade, .scroll-fade-up { opacity:0; transform: translateY(30px); transition: all 0.8s ease-out; }
+.in-view { opacity:1; transform: translateY(0); }

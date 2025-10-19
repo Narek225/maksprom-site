@@ -1,0 +1,17 @@
+[
+  { "name": "Губка хозяйственная Крокодильчик", "image": "n1.png", "category": "Губки хозяйственные", "page": "product1.php" },
+  { "name": "Губка Acryl для акриловых ванн", "image": "n2.jpg", "category": "Губки хозяйственные", "page": "product2.php" },
+  { "name": "Губка бытовая Ёршик для посуды", "image": "n3.jpg", "category": "Губки хозяйственные", "page": "product3.php" },
+  { "name": "Губка банная с массажным слоем", "image": "n4.jpg", "category": "Губки банные и мочалки для тела", "page": "product4.php" },
+  { "name": "Губка профилированная Супер", "image": "n5.jpg", "category": "Губки хозяйственные", "page": "product5.php" },
+  { "name": "Губка хозяйственная 2-ка XXL", "image": "n6.jpg", "category": "Губки хозяйственные", "page": "product6.php" },
+  { "name": "Губка хозяйственная 3-ка", "image": "n7.jpg", "category": "Губки хозяйственные", "page": "product7.php" },
+  { "name": "Губка хозяйственная 4-ка", "image": "n8.jpg", "category": "Губки хозяйственные", "page": "product8.php" },
+  { "name": "Губка хозяйственная 9*9, 5 шт", "image": "n9.jpg", "category": "Губки хозяйственные", "page": "product9.php" },
+  { "name": "Губка хозяйственная Гранд, 10 шт", "image": "n10.jpg", "category": "Губки хозяйственные", "page": "product10.php" },
+  { "name": "Губка хозяйственная ДА!!! 5 шт", "image": "n11.jpg", "category": "Губки хозяйственные", "page": "product11.php" },
+  { "name": "Губка банная для женщин", "image": "n12.jpg", "category": "Губки банные и мочалки для тела", "page": "product12.php" },
+  { "name": "Губка банная для мужчин", "image": "n13.jpg", "category": "Губки банные и мочалки для тела", "page": "product13.php" },
+  { "name": "Губка для мытья посуды", "image": "n14.jpg", "category": "Губки хозяйственные", "page": "product14.php" },
+  { "name": "Салфетки и тряпки", "image": "n15.jpg", "category": "Салфетки и тряпки", "page": "product15.php" }
+]
